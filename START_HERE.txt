@@ -1,0 +1,67 @@
+TECM OPERATIONS — SQLITE LAPTOP EDITION
+
+1. Extract the entire ZIP to a folder such as C:\TECM_Operations.
+   Do not run files while they are still inside the ZIP.
+2. Double-click SETUP_TECM.bat once. Internet is required to install Python packages.
+   Your existing Python 3.15 installation is used through the Windows py launcher.
+3. Double-click START_TECM.bat.
+4. The dashboard opens at http://localhost:8520 with no sign-in.
+   If the browser does not open automatically, enter that address yourself.
+5. Keep the terminal open. Closing it ends the laptop session.
+
+TECM —2
+
+1. Stop your old TECM terminal with Ctrl+C.
+2. Extract this ZIP into a NEW folder. Open TECM_Visual_Dashboard in VS Code.
+3. Run .\SETUP_TECM.bat, then .\START_TECM.bat.
+4. Open http://localhost:8517 (the new build uses port 8517, not 8501).
+5. Create your owner account. Create an organisation and approve the simulation.
+6. Expand KenGen, then click Masinga to see the approved dashboard layout.
+7. Look for "Visual dashboard edition" in the sidebar and dashboard header.
+8. Start/Pause/Reset operate on the selected site's readings.
+9. The gallery and alert buttons open their real pages. Condition assessment
+   supports fault injection, acknowledgement, findings, recovery and reso
+SQLite is part of Python. No database installation, Docker or PostgreSQL is required.
+The previous Visual Dashboard project is separate and unchanged.
+
+VS CODE ALTERNATIVE
+Open this extracted folder in VS Code. In its terminal:
+  py -3.15 -m venv .venv
+  .venv\Scripts\python.exe -m pip install -r requirements.txt
+  .venv\Scripts\python.exe launch.py
+
+If Python is available as python but not py, replace py -3.15 with python.
+Use launch.py so BOTH the collector and dashboard start.
+Running streamlit alone does not start the independent collector.
+
+FIRST SCREEN
+KenGen / Masinga opens with the approved five cards, priority queue, selected
+transformer, temperature trends, maintenance actions and equipment condition.
+Laptop records are illustrative fixtures, not a connection to live SCADA.
+The video is in Settings > Open TECM showcase and loops silently.
+
+DATABASE CONFIGURATION
+Keep defaults to use SQLite. For PostgreSQL later, read DEPLOYMENT.md and copy
+.env.example to .env. No source-code edit is needed to change database backends.
+Existing SQLite records are NOT automatically copied to PostgreSQL.
+
+CHECKS
+  .venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+  .venv\Scripts\python.exe -m pytest -q
+
+See README.md, DEPLOYMENT.md and VALIDATION.md for details and tested limits.
+
+EQUIPMENT PICTURES / ANIMATIONS / SERVICES
+Overview > Selected equipment: choose a category and an individual asset.
+Click its picture or Open equipment for the exact equipment information.
+Use Animations and Services in the top toolbar.
+Existing users: read UPGRADE_NOTES.md before moving their data.
+
+LATEST SITE WORKFLOW FEATURES
+Services: service-specific animations and practical operator benefits.
+Equipment > Files & QR: upload actual photographs, nameplate scans and manuals.
+Equipment > Limits & calibration: submit and approve limits; record due dates.
+Single-line: click equipment symbols; review actual site connectivity.
+Alerts: responsible staff, deadlines and the in-app escalation inbox.
+Settings: escalation policy and scheduled backups with SQLite restore tests.
+Read SITE_UPGRADE.md before upgrading an existing data directory.

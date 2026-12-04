@@ -1,0 +1,35 @@
+........................................................................ [ 94%]
+....                                                                     [100%]
+76 passed in 63.36s (0:01:03)
+
+.                                                                        [100%]
+1 passed in 2.26s
+
+Service 1: five-step automatic loop and active caption passed
+Service 2: five-step automatic loop and active caption passed
+Service 3: five-step automatic loop and active caption passed
+Service 4: five-step automatic loop and active caption passed
+Service 5: five-step automatic loop and active caption passed
+Single-line diagram: eight clickable asset symbols and matching information route passed
+Single-line component: nested drawing navigation bridge passed
+
+transformer: category/asset selectors, matching information link, facts and looping animation passed
+bushings: category/asset selectors, matching information link, facts and looping animation passed
+oltc: category/asset selectors, matching information link, facts and looping animation passed
+breakers: category/asset selectors, matching information link, facts and looping animation passed
+ctvt: category/asset selectors, matching information link, facts and looping animation passed
+arresters: category/asset selectors, matching information link, facts and looping animation passed
+relays: category/asset selectors, matching information link, facts and looping animation passed
+dc: category/asset selectors, matching information link, facts and looping animation passed
+Escaping and empty states passed
+
+Schema-2 launcher HTTP health: True
+kengen scheduled backup: Verified restore
+ketraco scheduled backup: Verified restore
+kplc scheduled backup: Verified restore
+Background escalation records: 10
+Scheduled archive files: 3
+Clean launcher exit: True
+No first-run email prompt: True
+
+Python 3.12.14 | qrcode 8.2
