@@ -1,0 +1,7 @@
+Launcher HTTP health: True
+Collector advanced without a browser: True
+kengen stored assets: 370
+ketraco stored assets: 370
+kplc stored assets: 370
+Launcher exited: True
+No first-run email prompt: True

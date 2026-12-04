@@ -1,0 +1,36 @@
+:root {color-scheme:light;--tecm-blue:#0755E9;--tecm-ink:#18253B;--tecm-muted:#526176;--tecm-border:#DCE4EF;--tecm-bg:#F3F6FB;}
+header[data-testid="stHeader"],[data-testid="stSidebar"]{display:none}
+.stApp,[data-testid="stAppViewContainer"]{background:var(--tecm-bg);color:var(--tecm-ink)}
+[data-testid="stMainBlockContainer"]{padding:1rem 1.5rem;max-width:1920px}
+[data-testid="stVerticalBlock"]{gap:.75rem}
+h1,h2,h3{letter-spacing:-.025em;color:var(--tecm-ink)}
+.mast{display:flex;justify-content:space-between;align-items:center;gap:16px;background:var(--tecm-blue);color:white;padding:17px 22px;border-radius:12px 12px 0 0;margin-bottom:-12px;box-shadow:0 5px 18px #0755e91a}
+.brand{font-size:25px;font-weight:800}.brand b{color:white;font-size:33px}.brand span{font-size:18px;font-weight:450;border-left:1px solid #ffffff66;margin-left:14px;padding-left:14px}.edition{color:white;font-size:13px;text-align:right}
+.st-key-tecm_navigation{background:var(--tecm-blue);padding:7px 14px 12px;border-radius:0 0 12px 12px;margin-bottom:5px}
+.st-key-tecm_navigation .stButton button{color:white;background:transparent;border:1px solid transparent;border-radius:7px;min-height:38px;font-weight:550}
+.st-key-tecm_navigation .stButton button:hover{background:#ffffff20;color:white;border-color:#ffffff55}
+.st-key-tecm_navigation .stButton button[kind="primary"]{background:white;color:var(--tecm-blue);border-color:white;box-shadow:0 2px 5px #0034a533}
+.st-key-tecm_navigation .stButton button[kind="primary"] p{color:var(--tecm-blue)}
+[data-testid="stForm"],[data-testid="stVerticalBlockBorderWrapper"]>div{background:white;border-radius:12px;border-color:var(--tecm-border)}
+[data-testid="stForm"]{padding:22px;border:1px solid var(--tecm-border);box-shadow:0 4px 20px #203a6410}
+[data-testid="stForm"]:has(input[type="password"]){max-width:480px;margin:28px auto}
+.login-brand{text-align:center;color:var(--tecm-blue);font-size:35px;font-weight:800;margin-top:8vh}
+.login-intro{text-align:center;color:var(--tecm-muted);font-size:15px}
+[data-testid="stMainBlockContainer"]:has(.login-brand) h1{text-align:center;font-size:24px;margin-top:16px}
+.reading-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.reading{background:white;border:1px solid var(--tecm-border);border-radius:10px;padding:13px 15px;box-shadow:0 3px 10px #203a6408;border-top:3px solid var(--tecm-blue)}
+.reading .label{font-size:12px;color:var(--tecm-muted);min-height:30px}.reading strong{font-size:23px;color:var(--tecm-ink)}.reading small{font-size:12px;color:var(--tecm-muted)}.reading .quality{font-size:10px;color:var(--tecm-muted);margin-top:5px}
+.note{color:var(--tecm-muted);font-size:13px}
+.stButton button,.stDownloadButton button{border:1px solid #C6D3E5;border-radius:8px;color:#1447A6;background:white}
+.stButton button:hover,.stDownloadButton button:hover{border-color:var(--tecm-blue);background:#EDF3FF;color:var(--tecm-blue)}
+.stButton button[kind="primary"],[data-testid="stFormSubmitButton"] button[kind="primary"]{background:var(--tecm-blue);border-color:var(--tecm-blue);color:white}
+.stButton button[kind="primary"]:hover{background:#0345C6;color:white}
+button:focus-visible,a:focus-visible{outline:3px solid #6596FF;outline-offset:3px}
+[data-baseweb="input"],[data-baseweb="select"]>div,[data-baseweb="textarea"]{background:white;border-color:#C6D3E5;color:var(--tecm-ink)}
+[data-baseweb="tab-list"]{border-bottom:1px solid var(--tecm-border)}
+[data-baseweb="tab"][aria-selected="true"]{color:var(--tecm-blue);font-weight:650}
+[data-testid="stMetric"]{background:white;border:1px solid var(--tecm-border);border-radius:10px;padding:14px}
+[data-testid="stExpander"]{background:white;border-radius:10px}
+.footer{color:var(--tecm-muted);font-size:12px;border-top:1px solid var(--tecm-border);padding-top:12px;margin-top:12px}
+@media(max-width:1000px){.reading-grid{grid-template-columns:repeat(4,minmax(0,1fr))}.brand span{font-size:15px}.mast{padding:14px}}
+@media(max-width:650px){.reading-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.brand span{display:none}.brand{font-size:22px}.edition{font-size:11px}.mast{gap:8px}[data-testid="stMainBlockContainer"]{padding:.7rem}.st-key-tecm_navigation{padding:7px}.login-brand{margin-top:4vh}}

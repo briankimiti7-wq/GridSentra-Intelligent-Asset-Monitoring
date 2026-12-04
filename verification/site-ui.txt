@@ -1,0 +1,7 @@
+Service 1: five-step automatic loop and active caption passed
+Service 2: five-step automatic loop and active caption passed
+Service 3: five-step automatic loop and active caption passed
+Service 4: five-step automatic loop and active caption passed
+Service 5: five-step automatic loop and active caption passed
+Single-line diagram: eight clickable asset symbols and matching information route passed
+Single-line component: nested drawing navigation bridge passed

@@ -1,0 +1,8 @@
+Schema-2 launcher HTTP health: True
+kengen scheduled backup: Verified restore
+ketraco scheduled backup: Verified restore
+kplc scheduled backup: Verified restore
+Background escalation records: 10
+Scheduled archive files: 3
+Clean launcher exit: True
+No first-run email prompt: True

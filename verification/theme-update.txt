@@ -1,0 +1,14 @@
+TECM royal-blue and white interface update
+Date: 2026-12-03
+Python regression suite: 76 passed in 70.30s.
+Page coverage: Overview, Equipment, Alerts, Trends, Reports, Maintenance,
+Settings, Showcase, Equipment Animations, Services, Single-line, Ask TECM.
+JavaScript DOM checks: all eight category/asset selectors, information links,
+facts and automatic equipment loops passed; empty states and escaping passed.
+Service walkthroughs: all five automatic loops and active captions passed.
+Single-line: eight symbols and nested navigation bridge passed.
+Site sign-in: form renders; invalid credentials rejected without an exception.
+Validation environment: Linux / Python 3.12.
+Rendered-browser visual inspection: unavailable; browser installation blocked.
+Windows / Python 3.15 execution: not performed.
+Public deployment: not performed.

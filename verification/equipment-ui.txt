@@ -1,0 +1,9 @@
+transformer: category/asset selectors, matching information link, facts and looping animation passed
+bushings: category/asset selectors, matching information link, facts and looping animation passed
+oltc: category/asset selectors, matching information link, facts and looping animation passed
+breakers: category/asset selectors, matching information link, facts and looping animation passed
+ctvt: category/asset selectors, matching information link, facts and looping animation passed
+arresters: category/asset selectors, matching information link, facts and looping animation passed
+relays: category/asset selectors, matching information link, facts and looping animation passed
+dc: category/asset selectors, matching information link, facts and looping animation passed
+Escaping and empty states passed
